@@ -109,6 +109,7 @@ class DB(Singleton):
             # memorize
             members.append(member)
             title2member[member['title']] = member
+            title2member[member['alias']] = member
 
         # organize data per position (current)
         data_current = OrderedDict()

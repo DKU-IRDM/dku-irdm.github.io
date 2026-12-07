@@ -24,7 +24,7 @@ Our research topics include, but are not limited to:
 * Interpreting Internal Model Behavior
 * Model Lightweighting via Pruning and Distillation
 
----
+<!-- --- -->
 
-We are looking for M.S., Ph.D., and Undergraduate Intern students!
-Please contact **jinseok.seol [at] dankook.ac.kr**.
+<!-- We are looking for M.S., Ph.D., and Undergraduate Intern students! -->
+<!-- Please contact **jinseok.seol [at] dankook.ac.kr**. -->
