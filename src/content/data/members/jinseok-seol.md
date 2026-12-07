@@ -5,8 +5,8 @@ status: published
 date: 2025-09-01
 title: Jinseok Seol
 slug: jinseok-seol
-summary: Jinseok Seol, Professor.
-alias: 제이미
+summary: 제이미, Professor.
+alias: 설진석
 cover: member.jpg
 image: jinseok-seol.jpg
 membership: current
