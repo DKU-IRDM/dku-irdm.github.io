@@ -2,7 +2,7 @@
 template: articles/publication
 category: publication
 status: published
-date: 2026-09-03
+date: 2026-09-23
 title: PALRec - Large Language Model-Based Sequential Recommendation With Parameter-Preserving Augmentation
 slug: 2026-tois-palrec-large-language-model-based-sequential-recommendation-with-parameter-preserving-augmentation
 summary: We propose PALRec, which enhances LLM-based recommendation by integrating collaborative signals through lightweight modules while preserving the LLM’s parameters and pre-trained knowledge.
